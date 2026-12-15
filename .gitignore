@@ -1,0 +1,11 @@
+build/
+*.apk
+*.idsig
+*.dex
+*.so
+*.jar
+*.aar
+.gradle/
+.idea/
+.DS_Store
+# debug.keystore is intentionally tracked for reproducible test-signed builds.

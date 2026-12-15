@@ -1,0 +1,4 @@
+minApiVersion=102
+targetApiVersion=102
+staticScope=true
+description=DockHide: hide the HyperOS dock's recent-task icons after MiDuo installs its hooks (MiDuo-compatible).
